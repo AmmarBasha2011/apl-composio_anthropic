@@ -1,20 +1,20 @@
 {
-  "name": "composio_anthropic",
-  "package": "composio-anthropic",
-  "version": "1.0.0",
-  "title": "مكتبة composio_anthropic — مكتبة composio_anthropic للغة APL للغة APL",
-  "description": "مكتبة composio_anthropic للغة APL. كلمات عربية للغة APL تلف حزمة composio_anthropic.",
-  "entry": "composio_anthropic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "composio-anthropic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "composio_anthropic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-composio_anthropic"
+ "name": "composio_anthropic",
+ "package": "composio-anthropic",
+ "version": "1.0.0",
+ "title": "مكتبة composio_anthropic للغة APL",
+ "description": "مكتبة composio_anthropic للغة APL. كلمات عربية للغة APL تلف حزمة composio_anthropic.",
+ "entry": "composio_anthropic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "composio-anthropic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "composio_anthropic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-composio_anthropic"
 }
