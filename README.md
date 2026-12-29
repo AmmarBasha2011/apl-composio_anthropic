@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة composio_anthropic للغة APL
 
 مكتبة composio_anthropic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `composio_anthropic`.
